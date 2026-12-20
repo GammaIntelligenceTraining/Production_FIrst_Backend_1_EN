@@ -1,0 +1,4 @@
+2026-12-17T08:00:01Z INFO payment-service started
+2026-12-17T08:01:14Z INFO batch orders.csv queued
+2026-12-17T08:01:19Z WARN slow response from fx-provider (420ms)
+2026-12-17T08:02:00Z ERROR failed to parse order ORD-1005

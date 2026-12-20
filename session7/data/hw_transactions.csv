@@ -1,0 +1,11 @@
+tx_id,merchant_email,amount,currency,status
+TX-2001,billing@northwind.io,240.00,USD,paid
+TX-2002,finance@contoso.eu,600.00,EUR,paid
+TX-2003,ops@fabrikam.co.uk,150.00,GBP,paid
+TX-2004,billing@northwind.io,-45.00,USD,paid
+TX-2005,ap@globex.jp,300.00,JPY,paid
+TX-2006,finance@contoso.eu,invalid_amt,EUR,paid
+TX-2007,ops@fabrikam.co.uk,6200.00,USD,paid
+TX-2008,,110.00,USD,paid
+TX-2009,finance@contoso.eu,95.50,EUR,pending
+TX-2010,billing@northwind.io,420.00,USD,refunded

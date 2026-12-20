@@ -1,0 +1,8 @@
+order_id,customer_email,amount,currency,status
+ORD-1001,alice@acme.io,149.50,USD,paid
+ORD-1002,bob@globex.com,89.00,EUR,paid
+ORD-1003,carol@initech.org,-25.00,USD,paid
+ORD-1004,dave@umbrella.net,310.00,GBP,paid
+ORD-1005,eve@soylent.io,not_a_number,USD,paid
+ORD-1006,frank@acme.io,42.25,USD,pending
+ORD-1007,grace@globex.com,215.00,EUR,paid

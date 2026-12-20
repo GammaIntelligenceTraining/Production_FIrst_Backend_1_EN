@@ -1,0 +1,8 @@
+2026-12-20T09:00:01Z INFO payment-worker started
+2026-12-20T09:00:15Z INFO loaded 10 transactions from batch
+2026-12-20T09:00:18Z WARN slow response from fx-api (640ms)
+2026-12-20T09:00:21Z INFO validated TX-2001
+2026-12-20T09:00:25Z ERROR invalid amount in TX-2006
+2026-12-20T09:00:27Z WARN retry 1/3 for webhook delivery
+2026-12-20T09:00:30Z ERROR missing merchant_email in TX-2008
+2026-12-20T09:00:32Z INFO batch processing finished

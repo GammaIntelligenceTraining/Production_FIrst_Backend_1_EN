@@ -1,0 +1,10 @@
+{
+  "service_name": "payment-ledger-ingest",
+  "supported_currencies": ["USD", "EUR"],
+  "fx_rates_to_usd": {
+    "USD": 1.0,
+    "EUR": 1.08
+  },
+  "max_single_order_usd": 10000.0,
+  "platform_fee_rate": 0.029
+}
